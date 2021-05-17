@@ -1,0 +1,4 @@
+* IN
+* OUT
+* NAME
+* SOS
