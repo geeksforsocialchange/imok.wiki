@@ -39,4 +39,4 @@ Please note server commands in caps ('YES', 'IN', 'OUT' etc.) are not currently 
 
 [Sign up on POEditor](https://poeditor.com/projects/view?id=428751) to submit a translation.
 
-Translations will be periodically reviewed and added to the project. If you'd like to add translations yourself see [[Translations]]
+[[Translations]] will be periodically reviewed and added to the project. If you'd like to add translations yourself see the wiki page on [[Translations]].
