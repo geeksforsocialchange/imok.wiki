@@ -180,6 +180,8 @@ dokku config:set --no-restart imok TWILIO_FROM_NUMBER='+15005550000'
 dokku config:set --no-restart imok PHONENUMBER_DEFAULT_REGION=US
 ```
 
+Note that you can't send invites to phone numbers other than your own on a Twilio trial account. It will show an error if you try and do this.
+
 Configuring Twilio to use WhatsApp is still in preview, and requires you to sign up with your Facebook Business account. We have tested imok with the [sandbox](https://www.twilio.com/console/sms/whatsapp/sandbox) but not a full integration.
 
 ### Allow anyone to register
