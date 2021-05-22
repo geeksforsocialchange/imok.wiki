@@ -37,4 +37,4 @@ wget https://raw.githubusercontent.com/dokku/dokku/v0.24.7/bootstrap.sh;
 DOKKU_TAG=v0.24.7 bash bootstrap.sh
 ```
 
-You can now continue with the rest of the [installation instructions](installation.md).
+You can now continue with the rest of the [installation instructions](../Setting-up-an-imok-server).
