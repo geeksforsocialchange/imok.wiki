@@ -11,7 +11,6 @@ These settings are specific to imok.
 | Key | Default | Description |
 |-----|---------|-------------|
 | TELEGRAM_TOKEN       | ''              | Bot token for the Telegram bot |
-| TELEGRAM_GROUP       | ''              | Telegram group to send admin notifications to |
 | REQUIRE_INVITE       | True            | Require members to be invited through the admin panel before they can use imok |
 | NOTIFY_EMAIL         | ''              | The email address to send admin notifications to |
 | MAIL_FROM            | root@localhost  | The email address that emails will come from  |
