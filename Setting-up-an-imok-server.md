@@ -114,6 +114,8 @@ export WEBHOOK='https://imok.example.com/application/telegram'
 curl "https://api.telegram.org/bot${BOT_TOKEN}/setWebHook?url=${WEBHOOK}"
 ```
 
+Once you have set the webhook and your imok site is up and running, you can add the bot to your Telegram group.  Doing so registers the group's chat_id in the imok database, so you may need to remove and re-add the bot from your group if you added it before the site is fully up and running.
+
 ### Configuring a domain name
 
 Setting up a domain name is mandatory for imok in order to ensure https security for users.
