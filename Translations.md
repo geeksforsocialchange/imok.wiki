@@ -6,6 +6,14 @@ Fuzzy translations tend to be ignored, so don't mark your translations as fuzzy 
 
 We will periodically add new translations to the project. If this isn't fast enough for you, read on for how to do this yourself.
 
+| Language | Coverage |
+|----------|----------|
+| English  | ![POEditor](https://img.shields.io/poeditor/progress/428751/en?token=46ada03b6b21327004482bbf9d3f4658) |
+| Arabic   | ![POEditor](https://img.shields.io/poeditor/progress/428751/ar?token=46ada03b6b21327004482bbf9d3f4658) |
+| French   | ![POEditor](https://img.shields.io/poeditor/progress/428751/fr?token=46ada03b6b21327004482bbf9d3f4658) |
+| German   | ![POEditor](https://img.shields.io/poeditor/progress/428751/de?token=46ada03b6b21327004482bbf9d3f4658) |
+| Spanish  | ![POEditor](https://img.shields.io/poeditor/progress/428751/es?token=46ada03b6b21327004482bbf9d3f4658) |
+
 ## How to add new translations
 
 Adding additional languages for the first time requires a number of steps. If you are unable to follow these steps then feel free to raise a GitHub issue requesting the new language, or join our [Discord server](https://discord.gg/4JKak6aymM). The documentation below describes how you would add a Welsh translation (language code `cy_GB`) as an example.
