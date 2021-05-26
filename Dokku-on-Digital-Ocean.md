@@ -25,4 +25,4 @@ You will then see a list of droplets in your interface. Give it a second while i
 1. Copy the IP address (e.g. 123.123.123.123)
 1. In the terminal on your computer, type `ssh root@YOUR_IP`. Type 'yes' when it asks you if you want to proceed.
 
-You can now return to the main [installation instructions](../Setting-up-an-imok-server) where you left off.
+You can now return to the main [[installation instructions|Setting up an imok server]] where you left off.
