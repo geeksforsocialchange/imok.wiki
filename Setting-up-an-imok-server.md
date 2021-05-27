@@ -11,7 +11,7 @@ You will need:
 1. A domain name to use with the service. This guide assumes you will install imok on a subdomain, e.g. `imok.mydomain.com`.
 1. (optional) A [Twilio account](https://www.twilio.org/) for using imok via SMS and WhatsApp. Twilio give generous credits to registered charities. [You can check your eligibility here](https://www.twilio.org/check-eligibility/).
 
-It might help to make a copy of [settings.md](settings.md) on your computer to keep all your information in.
+It might help to make a copy of [[Important-Settings]] on your computer to keep all your information in.
 
 
 ## Installing imok
@@ -20,10 +20,10 @@ For development we recommend Digital Ocean as it's really easy to get up and run
 
 For production environments we recommend a VPS service in a country with strong privacy laws such as 1984.is, which is based in Iceland and runs on green energy.
 
-If you are using a server provider not listed here, then follow the [1984.is installation documentation](installation-1984.md) because it includes steps to install Dokku which isn't necessary on Digital Ocean.
+If you are using a server provider not listed here, then follow the [[Dokku on 1984 installation|Dokku-on-1984.is]] because it includes steps to install Dokku which isn't necessary on Digital Ocean.
 
-- [Digital Ocean install instructions](installation-digital-ocean.md)
-- [1984.is install instructions](installation-1984.md)
+- [[Digital Ocean install instructions|Dokku-on-Digital-Ocean]]
+- [[Dokku on 1984 installation instructions|Dokku-on-1984.is]]
 
 After you've followed one of these guides come back here to continue the guide.
 
@@ -127,10 +127,6 @@ In your domain name config you need to add an A record for the subdomain you wan
 * Value: YOUR_IP
 * TTL: Automatic
 
-On Namecheap this will look something like this:
-
-![Example screenshot on Namecheap](dns-config.png)
-
 Back on your imok server:
 
 ```shell
@@ -149,7 +145,7 @@ HTTP traffic will be automatically redirected to HTTPS.  You need to leave the H
 
 Well done! You've finished the basic setup. You can now log into your site at https://imok.mydomain.com/ruok.
 
-If you're running a real-world instance we've provided [some tips on running a more secure deployment](deployment.md).
+If you're running a real-world instance we've provided [[some tips on running a more secure deployment|Deploying-imok-in-the-real-world]].
 
 ## Optional steps
 
