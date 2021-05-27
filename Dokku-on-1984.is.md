@@ -2,7 +2,7 @@
 
 While GFSC do not advocate the use of cryptocurrency for environmental reasons, if you are absolutely determined to conceal your identity you can pay for 1984 services anonymously with Bitcoin or Monero. Obtaining and paying with Bitcoin or Monero is out of scope for this document.
 
-Unlike [Digital Ocean](installation-digital-ocean.md), 1984 do not provide a pre-configured Dokku server.  So the work is slightly more involved.
+Unlike [[Digital Ocean|Dokku-on-Digital-Ocean]], 1984 do not provide a pre-configured Dokku server.  So the work is slightly more involved.
 
 To switch to English language pages, click on the flag at the top right of the page.
 
@@ -37,4 +37,4 @@ wget https://raw.githubusercontent.com/dokku/dokku/v0.24.7/bootstrap.sh;
 DOKKU_TAG=v0.24.7 bash bootstrap.sh
 ```
 
-You can now continue with the rest of the [installation instructions](../Setting-up-an-imok-server).
+You can now continue with the rest of the [[installation instructions|Setting-up-an-imok-server]].
